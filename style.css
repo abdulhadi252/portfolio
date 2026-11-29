@@ -155,7 +155,7 @@ nav.scrolled {
     font-size: 1.5rem;
     font-style: italic;
     font-weight: 600;
-    color: blue;
+    color: var(--primary);
     letter-spacing: .5px;
     transition: color .3s;
 }
